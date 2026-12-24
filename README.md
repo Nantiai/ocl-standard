@@ -1,5 +1,7 @@
 # OCL standard
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nantiai-ocl-standard-4e1f620f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nantiai-ocl-standard-4e1f620f)
+
 OCL is an experimental open format for giving AI systems structured, scoped,
 and verifiable business meaning for Odoo.
 
